@@ -121,11 +121,11 @@ sens <- bind_rows(
   pool(filter(L2, recruitment_channel != "advocacy or vendor channels"), "6 excluding advocacy or vendor recruitment"),
   pool(filter(L2, grey == "journal"), "7 journal articles only"),
   pool(filter(L2, n >= 100), "8 excluding n < 100"),
-  pool_iv(L2, "9 inverse-variance REML-HK"),
-  pool(filter(L2, !sample_id %in% manual_samples), "11 excluding samples whose main report R1 downloaded by hand (D3)")
+  pool_iv(L2, "9 inverse-variance REML-HK")
 )
-loo <- bind_rows(lapply(seq_len(nrow(L2)), function(i) pool(L2[-i, ], paste("10 leave out", L2$sample_id[i], L2$first_author[i]))))
-sens <- bind_rows(sens, loo)
+hand <- pool(filter(L2, !sample_id %in% manual_samples), "11 excluding samples whose main report was obtained by hand (D3)")
+loo <- bind_rows(lapply(seq_len(nrow(L2)), function(i) pool(L2[-i, ], paste("10 leave-one-out: without", gsub("^Abdullah$", "Leong Bin Abdullah", L2$first_author[i]), L2$year[i]))))
+sens <- bind_rows(sens, loo, hand)
 write_csv(sens, file.path(res_dir, "sensitivity.csv"))
 
 # ---------------------------------------------------------------- meta-biases (§16)
@@ -151,18 +151,26 @@ fp <- L2 %>% mutate(p = cases / n, ci = lapply(seq_len(n()), function(i) binom.t
                     lo = sapply(ci, `[`, 1), hi = sapply(ci, `[`, 2),
                     panel = ifelse(code == "L2", "DSM-5 criteria (checklist or SUDST)", "Dependence scale or ASSIST"),
                     regular_lab = ifelse(regular == "yes", "Regular users only", "Any use"),
-                    lab = sprintf("%s %s (%s, %s), n = %s", first_author, year, country, instrument, trimws(format(n, big.mark = ",")))) %>%
+                    lab = sprintf("%s %s (%s, %s), n = %s", first_author, year, country, instrument, trimws(format(n, big.mark = ","))),
+                    txt = sprintf("%.1f", 100 * p)) %>%
   mutate(panel = factor(panel, levels = c("DSM-5 criteria (checklist or SUDST)", "Dependence scale or ASSIST"))) %>%
   arrange(panel, p)
-fp$lab <- factor(fp$lab, levels = rev(fp$lab))
+dsm <- filter(sens, startsWith(analysis, "1 "))
+pool_lab <- "Pooled, DSM-5 checklists"
+fp$lab <- factor(fp$lab, levels = c(pool_lab, rev(fp$lab)))
 vl <- tibble(panel = factor("DSM-5 criteria (checklist or SUDST)", levels = levels(fp$panel)), x = dsm_pool)
+pd <- tibble(panel = vl$panel, lab = factor(pool_lab, levels = levels(fp$lab)), p = dsm$prev / 100, lo = dsm$lo / 100, hi = dsm$hi / 100, txt = sprintf("%.1f", dsm$prev))
+both <- bind_rows(select(pd, panel, lab, p), select(fp, panel, lab, p))
 g <- ggplot(fp, aes(x = 100 * p, y = lab)) +
+  geom_blank(data = both) +   # fixes the order: the pooled estimate at the bottom of its panel
   geom_errorbarh(aes(xmin = 100 * lo, xmax = 100 * hi), height = 0.2) +
-  geom_point(aes(shape = regular_lab), size = 2.4, fill = "black") +
-  geom_vline(data = vl, aes(xintercept = x), linetype = 2) +
+  geom_vline(data = vl, aes(xintercept = x), linetype = 2, linewidth = 0.3) +
+  geom_point(aes(shape = regular_lab), size = 2.2, fill = "white") +
+  geom_errorbarh(data = pd, aes(xmin = 100 * lo, xmax = 100 * hi), height = 0.2) + geom_point(data = pd, shape = 23, size = 2.8, fill = "black") +
+  geom_text(aes(x = 100 * hi, label = txt), hjust = -0.35, size = 2.7) + geom_text(data = pd, aes(x = 100 * hi, label = txt), hjust = -0.35, size = 2.7) +
   facet_grid(panel ~ ., scales = "free_y", space = "free_y", labeller = label_wrap_gen(18)) +
-  scale_shape_manual(values = c("Any use" = 1, "Regular users only" = 15), name = NULL) +
-  scale_x_continuous(limits = c(0, 100), breaks = seq(0, 100, 25)) +
+  scale_shape_manual(values = c("Any use" = 21, "Regular users only" = 15), name = NULL) +
+  scale_x_continuous(limits = c(0, 109), breaks = seq(0, 100, 25)) +
   labs(x = "Moderate-to-severe kratom use disorder or dependence, % (95% CI)", y = NULL) +
   theme_minimal(base_size = 10) + theme(strip.text.y = element_text(angle = 0), legend.position = "bottom")
 ggsave(file.path(fig_dir, "forest_L2.pdf"), g, width = 7.5, height = 4.8)

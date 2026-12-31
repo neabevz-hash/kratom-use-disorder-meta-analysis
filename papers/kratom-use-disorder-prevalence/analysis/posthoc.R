@@ -37,8 +37,9 @@ write_csv(sex %>% select(-se), file.path(res_dir, "posthoc_sex.csv"))
 
 g <- ggplot(fr, aes(x = doses, y = pct)) + geom_point(aes(size = n)) +
   geom_errorbar(aes(ymin = lo, ymax = hi), width = 0.15) + geom_line(linetype = 2) +
+  geom_text(aes(y = 4, label = paste0("n = ", n)), size = 2.8) +
   scale_x_continuous(breaks = 1:6) + scale_size_continuous(range = c(1.5, 4), guide = "none") +
-  labs(x = "Kratom doses per day", y = "Kratom use disorder (DSM-5, ≥ 2 criteria), % (95% CI)") +
+  labs(x = "Kratom doses per day", y = "Any KUD, % (95% CI)") + scale_y_continuous(limits = c(0, 60), breaks = seq(0, 60, 10)) +
   theme_minimal(base_size = 10)
 ggsave(file.path(fig_dir, "posthoc_frequency.pdf"), g, width = 5, height = 3.5)
 ggsave(file.path(fig_dir, "posthoc_frequency.png"), g, width = 5, height = 3.5, dpi = 300)

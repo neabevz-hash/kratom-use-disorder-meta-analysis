@@ -4,103 +4,186 @@
 
 | Study | Country (data years) | Sample; recruitment | n | Regular use required | Instrument | L1/L2/L3, % | JBI 2/6/9 |
 |---|---|---|---|---|---|---|---|
-| Garcia-Romeu (2020) | USA (2017) | Kratom users, online; advocacy or vendor channels | 2,798 | no | DSM-5-SUD | 12.3/2.0/– | N/Y/N |
-| Smith (2022) | USA (2021) | Adults with lifetime use, online (mTurk); general | 129 | no | DSM-5-SUD | 29.5/15.5/8.5 | N/Y/Y |
-| Rogers (2024) | USA (2022) | Regular users, online; advocacy or vendor channels | 395 | ≥ 3 times a week, ≥ 4 weeks | DSM-5-SUD | 46.6/19.2/6.6 | N/Y/N |
-| Hill (2024) | USA (2023) | Current consumers, online; advocacy or vendor channels | 2,061 | no | DSM-5-SUD | 25.5/8.6/3.5 | N/Y/N |
-| Hill (2025) | USA (2023-2024) | Adults who use kava or kratom, online; general | 323 | no | DSM-5-SUD | 38.1/19.5/10.5 | N/Y/N |
-| Kunová (2022) | Czechia (NR) | Regular users, community; general | 10 | weekly | LDQ | –/60.0†/– | N/N/U |
-| Koktavá (2024) | Czechia (2024) | Adults who used kratom, online; advocacy or vendor channels | 224 | no | SDS | –/28.6†/– | N/N/N |
-| Singh (2014) | Malaysia (2012) | Regular users, community; general | 293 | ≥ 6 months | LDQ | –/100.0†/– | N/N/U |
-| Leong Bin Abdullah (2019) | Malaysia (NR) | Regular users, community; general | 150 | ≥ 2 times a day, > 1 year | KDS | –/–/– | N/Y/U |
-| Saengmolee (2022) | Thailand (NR) | Long-term users, community; not stated | 28 | ≥ 2 years | KDS | –/85.7†/– | N/Y/U |
-| Yang (2023) | Malaysia (2019-2020) | Regular users, community; general | 60 | daily, 12 months | interview | 41.7/–/– | N/Y/U |
-| Nimphae (2025) | Thailand (2023) | Military conscripts; general | 208 | no | SUDST | 34.1/12.0/1.0 | U/Y/U |
-| Ang (2026) | Malaysia (2024-2025) | Daily users, community; general | 100 | daily, ≥ 1 year | KDS | –/55.0†/– | N/U/U |
-| Kanchanasim (2026) | Thailand (2024) | Hospital support staff; general | 80 | no | ASSIST | –/0.0‡/– | N/N/U |
+| Garcia-Romeu (2020) | USA (2017) | Kratom users, online; advocacy or vendor channels | 2,798 | no | DSM-5-SUD | 12.3/2.4/0.6 | N/⁠Y/⁠N |
+| Smith (2022) | USA (2021) | Adults with lifetime use, online (mTurk); general | 129 | no | DSM-5-SUD | 29.5/15.5/8.5 | N/⁠Y/⁠Y |
+| Rogers (2024) | USA (2022) | Regular users, online; advocacy or vendor channels | 395 | ≥ 3 times a week, ≥ 4 weeks | DSM-5-SUD | 46.6/19.2/6.6 | N/⁠Y/⁠N |
+| Hill (2024) | USA (2023) | Current consumers, online; advocacy or vendor channels | 2,061 | no | DSM-5-SUD | 25.5/8.6/3.5 | N/⁠Y/⁠N |
+| Hill (2025) | USA (2023-2024) | Adults who use kava or kratom, online; general | 323 | no | DSM-5-SUD | 38.1/19.5/10.5 | N/⁠Y/⁠N |
+| Kunová (2022) | Czechia (NR) | Regular users, community; general | 10 | weekly | LDQ | –/60.0†/– | N/⁠N/⁠U |
+| Koktavá (2024) | Czechia (2024) | Adults who used kratom, online; advocacy or vendor channels | 224 | no | SDS | –/28.6†/– | N/⁠N/⁠N |
+| Singh (2014) | Malaysia (2012) | Regular users, community; general | 293 | ≥ 6 months | LDQ | –/100.0†/– | N/⁠N/⁠U |
+| Leong Bin Abdullah (2019) | Malaysia (NR) | Regular users, community; general | 150 | ≥ 2 times a day, > 1 year | KDS | –/–/– | N/⁠Y/⁠U |
+| Saengmolee (2022) | Thailand (NR) | Long-term users, community; not stated | 28 | ≥ 2 years | KDS | –/85.7†/– | N/⁠Y/⁠U |
+| Yang (2023) | Malaysia (2019-2020) | Regular users, community; general | 60 | daily, 12 months | interview | 41.7/–/– | N/⁠Y/⁠U |
+| Kanchanasim (2024) | Thailand (2024) | Hospital support staff; general | 80 | no | ASSIST | –/0.0‡/– | N/⁠N/⁠U |
+| Nimphae (2025) | Thailand (2023) | Military conscripts; general | 208 | no | SUDST | 34.1/12.0/1.0 | U/⁠Y/⁠U |
+| Ang (2026) | Malaysia (2024-2025) | Daily users, community; general | 100 | daily, ≥ 1 year | KDS | –/55.0†/– | N/⁠U/⁠U |
 
-L1, any use disorder (DSM-5 ≥ 2 criteria); L2, moderate-to-severe use disorder (DSM-5 ≥ 4) or dependence; † dependence scale (KDS ≥ 14, SDS or LDQ at the authors' cut-off); ‡ ASSIST ≥ 27; L3, severe use disorder (DSM-5 ≥ 6). Leong Bin Abdullah (2019) reported only KDS ≥ 35 beside a merged 0–34 band (43/150, 28.7%), which fits no level; it is described but not pooled. JBI items: 2, participants sampled appropriately; 6, valid methods for identifying the condition; 9, adequate response rate (Y, yes; N, no; U, unclear). ASSIST, Alcohol, Smoking and Substance Involvement Screening Test; DSM-5-SUD, DSM-5 substance use disorder checklist; KDS, Kratom Dependence Scale; LDQ, Leeds Dependence Questionnaire; SDS, Severity of Dependence Scale; SUDST, Substance Use Disorder Screening Test (DSM-5 checklist); NR, not reported.
+L1, any use disorder (DSM-5 ≥ 2 criteria); L2, moderate-to-severe use disorder (DSM-5 ≥ 4) or dependence; † dependence scale (KDS ≥ 14, SDS or LDQ at the authors' cut-off); ‡ ASSIST ≥ 27; L3, severe use disorder (DSM-5 ≥ 6). Leong Bin Abdullah (2019) reported KDS ≥ 35 in 43 of 150 people (28.7%) and merged all lower scores (0–34), so none of the levels can be built; the sample is not pooled. In Garcia-Romeu (2020), counts come from Table 2 of the article (51 moderate and 17 severe cases); its abstract gives 56 cases (2%) for moderate and severe combined. In Kunová (2022), the author classified 4 of 10 people as medium dependence, and the printed band (LDQ 10–22) gives 6 of 10. In Kanchanasim (2026), 9 of the 80 people had used kratom in the past 3 months, the period that ASSIST covers; values come from the thesis version of a later article. JBI items: 2, participants sampled appropriately; 6, valid methods for identifying the condition; 9, adequate response rate (Y, yes; N, no; U, unclear). ASSIST, Alcohol, Smoking and Substance Involvement Screening Test; DSM-5-SUD, DSM-5 substance use disorder checklist; KDS, Kratom Dependence Scale; LDQ, Leeds Dependence Questionnaire; SDS, Severity of Dependence Scale; SUDST, Substance Use Disorder Screening Test (DSM-5 checklist); NR, not reported.
 
 **Table 2.** Pooled prevalence of kratom use disorder and dependence among people who use kratom.
 
 | Analysis | k | n | % (95% CI) | 95% PI | I², % |
 |---|---|---|---|---|---|
+| **Five North American samples, DSM-5 criteria** | | | | | |
+| L1 any use disorder | 5 | 5,706 | 28.6 (18.7–41.0) | 9.5–60.3 | 98.3 |
+| L2 moderate-to-severe | 5 | 5,706 | 10.6 (5.3–20.1) | 1.9–42.4 | 97.9 |
+| L3 severe | 5 | 5,706 | 4.2 (1.7–9.9) | 0.5–28.9 | 96.6 |
 | **All samples** | | | | | |
 | L1 any use disorder | 7 | 5,974 | 30.8 (22.5–40.7) | 12.0–59.3 | 97.3 |
-| L2 moderate-to-severe or dependence (primary) | 12 | 6,649 | 29.1 (6.9–69.4) | 0.1–99.4 | 99.6 |
-| L3 severe use disorder | 5 | 3,116 | 5.1 (2.7–9.3) | 1.2–18.8 | 91 |
-| **North America** | | | | | |
-| L1 any use disorder | 5 | 5,706 | 28.6 (18.7–41.0) | 9.5–60.3 | 98.3 |
-| L2 moderate-to-severe | 5 | 5,706 | 10.2 (4.8–20.5) | 1.5–45.3 | 98.1 |
-| L3 severe | 4 | 2,908 | 6.5 (4.2–10.0) | 2.6–15.3 | 83.8 |
+| L2 moderate-to-severe or dependence (primary outcome) | 12 | 6,649 | 29.4 (7.1–69.5) | 0.1–99.4 | 99.7 |
+| L3 severe use disorder | 6 | 5,914 | 3.4 (1.4–7.9) | 0.3–25.9 | 96.2 |
 | **Southeast Asia** | | | | | |
 | L2 moderate-to-severe or dependence | 5 | 709 | 55.6 (1.0–99.4) | 0.0–100.0 |  |
 | **Europe** | | | | | |
 | L2 dependence (SDS, LDQ) | 2 | 234 | not pooled (k < 3) |  |  |
 | **L2 by sample type** | | | | | |
-| Online consumers | 6 | 5,930 | 12.3 (6.1–23.4) | 1.8–51.8 | 98.2 |
+| Online consumers | 6 | 5,930 | 12.7 (6.5–23.1) | 2.1–49.2 | 98.0 |
 | Community users | 4 | 431 | 91.8 (36.3–99.6) | 2.0–100.0 | 96.7 |
+| Other samples (conscripts, hospital staff) | 2 | 288 | not pooled (k < 3); 0.0 and 12.0 | | |
 | **L2 by case definition** | | | | | |
-| DSM-5 criteria or interview only | 6 | 5,914 | 10.5 (5.5–18.9) | 1.9–41.2 | 97.5 |
+| DSM-5 symptom checklists only | 6 | 5,914 | 10.8 (6.0–18.6) | 2.3–38.6 | 97.1 |
 
-Binomial–normal generalized linear mixed models with a logit link. The Southeast Asia model did not converge in metafor and was fitted with lme4 (Wald CI; prediction interval from τ). PI, prediction interval. All sensitivity analyses: Table S1.
+Binomial–normal generalized linear mixed models with a logit link. The Southeast Asia model did not converge in metafor and was fitted with lme4 (Wald CI; prediction interval from τ), which gives no I². DSM-5 symptom checklists: five US surveys and the Thai SUDST; no diagnostic interview reported Level 2. CI, confidence interval; PI, prediction interval. Sensitivity analyses: Tables S1 and S2.
 
 **Table 3.** Moderators of prevalence and post hoc within-study contrasts.
 
 | Analysis | Contrast | OR (95% CI) | p |
 |---|---|---|---|
-| Pre-specified multilevel model, all estimates (13 samples) | L2 vs L1 | 0.25 (0.23–0.29) | < 0.001 |
-| | L3 vs L1 | 0.1 (0.09–0.12) | < 0.001 |
-| | Regular use required vs not | 23.67 (1.99–282.05) | 0.012 |
-| | Southeast Asia vs North America | 1.68 (0.12–24.1) | 0.70 |
-| | Europe vs North America | 2.86 (0.1–82.58) | 0.54 |
-| Region, L2 only (GLMM, k = 12) | Southeast Asia vs North America | 11.06 (0.4–309.41) | 0.34 (omnibus) |
-| Post hoc: dosing frequency, Hill et al. (2024), n = 1,743 | per additional daily dose (1–6); any use disorder 21.4% at 1 vs 40.2% at 5–6 doses a day | 1.27 (1.17–1.37) | < 0.001 |
-| Post hoc: sex, Smith et al. (2022) | men vs women, any use disorder (40.3% vs 19.4%) | 2.81 (1.27–6.18) | |
-| Post hoc: sex, Hill et al. (2024) | men vs women, any use disorder (29.2% vs 21.2%) | 1.54 (1.25–1.89) | |
-| Small-study effects, L2 | logit prevalence on 1/√n (REML, Hartung–Knapp) | slope 9.494 | 0.36 |
-| Publication status, L2 | journal vs grey literature (GLMM) | log-OR 0.372 | 0.84 |
+| Pre-specified multilevel model, all estimates (13 samples) | Regular use required vs not | 23.54 (1.99–279) | 0.012 |
+| | Southeast Asia vs North America | 1.65 (0.11–23.55) | 0.71 |
+| | Europe vs North America | 2.78 (0.10–79.56) | 0.55 |
+| Post hoc: same model with type of instrument | Regular use required vs not, adjusted for dependence scale | 3.60 (0.57–22.72) | 0.17 |
+| | Dependence scale (KDS, SDS, LDQ) vs other instruments | 93.29 (7.49–1,161) | < 0.001 |
+| | Regular use required vs not, adjusted for any instrument not based on DSM criteria | 16.20 (1.60–164) | 0.018 |
+| | Regular use required vs not, estimates based on DSM criteria only (7 samples) | 2.01 (0.77–5.21) | 0.15 |
+| Region, L2 only (GLMM, k = 12) | Southeast Asia vs North America | 10.63 (0.39–291) | 0.35 (omnibus) |
+| Post hoc: dosing frequency, Hill et al. (2024), n = 1,743 | per additional daily dose (1–6); any use disorder 21.5% at 1–3 vs 40.2% at 5–6 doses a day | 1.27 (1.17–1.37) | < 0.001 |
+| Post hoc: sex, Smith et al. (2022) | men vs women, any use disorder (40.3% vs 19.4%) | 2.81 (1.27–6.18) | 0.010 |
+| Post hoc: sex, Hill et al. (2024) | men vs women, any use disorder (29.2% vs 21.2%) | 1.54 (1.25–1.89) | < 0.001 |
 
-The multilevel model nests estimates (L1, L2, L3) within samples (binomial GLMM, lme4, Wald CI). Regular use required: the sample was restricted to people using kratom at least weekly or daily, or for a minimum period (Table 1).
+OR, odds ratio; CI, confidence interval. The multilevel model nests estimates within samples (binomial GLMM, lme4, Wald CI) and also contains the level (L1, L2, L3); the odds ratios of the levels are not shown, because the levels are nested counts of the same people. Regular use required: the sample was restricted to people using kratom at least weekly or daily, or for a minimum period (Table 1).
 
-**Table 4.** GRADE summary of findings (event rates; rules fixed before rating, deviations C2).
+**Table 4.** GRADE summary of findings (event rates; rules fixed before rating, Supplementary File S1).
 
-| Outcome | k | Prevalence, % (95% CI) | Risk of bias | Inconsistency | Imprecision | Indirectness | Publication bias | Certainty |
-|---|---|---|---|---|---|---|---|---|
-| L2 moderate-to-severe or dependence (primary) | 12 | 29.1 (6.9–69.4) | serious | very serious (PI width 99 pp) | serious | serious | not detected | **very low** |
-| L1 any use disorder | 7 | 30.8 (22.5–40.7) | serious | serious (PI width 47 pp) | serious | serious | not detected | **very low** |
-| L3 severe use disorder | 5 | 5.1 (2.7–9.3) | serious | not serious (PI width 18 pp) | not serious | serious | not detected | **low** |
-| L2, North America | 5 | 10.2 (4.8–20.5) | serious | serious (PI width 44 pp) | serious | serious | not detected | **very low** |
-| L1, North America | 5 | 28.6 (18.7–41) | serious | very serious (PI width 51 pp) | serious | serious | not detected | **very low** |
-| L3, North America | 4 | 6.5 (4.2–10) | serious | not serious (PI width 13 pp) | not serious | serious | not detected | **low** |
+| Outcome | k | % (95% CI) | Risk of bias | Inconsistency (PI width, points) | Imprecision | Indirectness | Certainty |
+|---|---|---|---|---|---|---|---|
+| L2, all samples (primary) | 12 | 29.4 (7.1–69.5) | −1 | −2 (99) | −1 | −1 | **very low** |
+| L1, all samples | 7 | 30.8 (22.5–40.7) | −1 | −1 (47) | −1 | −1 | **very low** |
+| L3, all samples | 6 | 3.4 (1.4–7.9) | −1 | −1 (26) | 0 | −1 | **very low** |
+| L2, North America | 5 | 10.6 (5.3–20.1) | −1 | −1 (40) | −1 | −1 | **very low** |
+| L1, North America | 5 | 28.6 (18.7–41.0) | −1 | −2 (51) | −1 | −1 | **very low** |
+| L3, North America | 5 | 4.2 (1.7–9.9) | −1 | −1 (28) | 0 | −1 | **very low** |
 
-Start: high (prevalence in the target population). One level down for each serious concern (two for very serious inconsistency). Indirectness: most participants came from samples recruited through advocacy or vendor channels or restricted to regular use.
+L1, any use disorder; L2, moderate-to-severe use disorder or dependence; L3, severe use disorder; PI, prediction interval. Numbers are levels of certainty taken off, starting from high: −1 for a serious and −2 for a very serious concern. Publication bias was not detected for any outcome. Indirectness: most participants came from samples recruited through advocacy or vendor channels or restricted to regular use.
 
 **Table S1.** Sensitivity analyses of the primary outcome (L2).
 
 | Analysis | k | n | % (95% CI) | 95% PI | I², % |
 |---|---|---|---|---|---|
-| Primary analysis | 12 | 6,649 | 29.1 (6.9–69.4) | 0.1–99.4 | 99.6 |
-| 1 DSM-5, SUDST or interview only (no scales, no ASSIST) | 6 | 5,914 | 10.5 (5.5–18.9) | 1.9–41.2 | 97.5 |
-| 2 probability, census or consecutive samples | 0 | 0 | not pooled (k < 3) |  |  |
-| 3 valid identification (JBI 6 = yes) | 7 | 5,942 | 16.6 (6.0–38.2) | 0.8–82.7 | 99.1 |
-| 4 response >= 60% or handled (JBI 9 = yes) | 1 | 129 | not pooled (k < 3) |  |  |
-| 5 excluding patients | 12 | 6,649 | 29.1 (6.9–69.4) | 0.1–99.4 | 99.6 |
-| 6 excluding advocacy or vendor recruitment | 8 | 1,171 | 44.7 (5.5–91.8) | 0.0–99.9 | 99.4 |
-| 7 journal articles only | 8 | 6,307 | 31.6 (5.4–78.8) | 0.1–99.5 | 99.7 |
-| 8 excluding n < 100 | 9 | 6,531 | 30.7 (6.8–72.9) | 0.2–99.2 | 99.7 |
-| 9 inverse-variance REML-HK | 12 | 6,649 | 28.6 (6.7–69.0) | 0.1–99.1 | 99.5 |
-| 11 excluding samples whose main report R1 downloaded by hand (D3) | 9 | 4,215 | 26.0 (11.4–48.9) | 1.5–88.7 | 98.5 |
-| 10 leave out S01 Ang | 11 | 6,549 | 27.0 (5.3–71.2) | 0.1–99.6 | 99.7 |
-| 10 leave out S02 Hill | 11 | 6,326 | 30.2 (6.0–74.5) | 0.1–99.6 | 99.7 |
-| 10 leave out S03 Nimphae | 11 | 6,441 | 31.3 (6.4–75.3) | 0.1–99.6 | 99.7 |
-| 10 leave out S05 Koktavá | 11 | 6,425 | 29.2 (5.7–73.7) | 0.1–99.6 | 99.7 |
-| 10 leave out S06 Rogers | 11 | 6,254 | 30.2 (6.0–74.5) | 0.1–99.6 | 99.7 |
-| 10 leave out S07 Kunová | 11 | 6,639 | 26.7 (5.3–70.5) | 0.1–99.5 | 99.7 |
-| 10 leave out S08 Saengmolee | 11 | 6,621 | 24.1 (5.0–65.7) | 0.1–99.3 | 99.7 |
-| 10 leave out S09 Smith | 11 | 6,520 | 30.7 (6.2–74.9) | 0.1–99.6 | 99.7 |
-| 10 leave out S10 Garcia-Romeu | 11 | 3,851 | 35.3 (8.5–76.3) | 0.1–99.6 | 99.6 |
-| 10 leave out S11 Hill | 11 | 4,588 | 32.1 (6.7–75.6) | 0.1–99.6 | 99.6 |
-| 10 leave out S13 Kanchanasim | 11 | 6,569 | 38.4 (11.7–74.6) | 0.3–99.2 | 99.6 |
-| 10 leave out S14 Singh | 11 | 6,356 | 18.3 (7.1–39.6) | 0.6–89.4 | 99.1 |
+| Primary analysis | 12 | 6,649 | 29.4 (7.1–69.5) | 0.1–99.4 | 99.7 |
+| 1. DSM-5 symptom checklists only (five US surveys and the SUDST; no interview reported L2) | 6 | 5,914 | 10.8 (6.0–18.6) | 2.3–38.6 | 97.1 |
+| 2. Probability, census or consecutive samples | 0 | 0 | not pooled (k < 3) |  |  |
+| 3. Valid identification (JBI 6 = yes) | 7 | 5,942 | 16.9 (6.3–38.0) | 0.9–81.6 | 99.0 |
+| 4. Response ≥ 60% or handled (JBI 9 = yes) | 1 | 129 | not pooled (k < 3) |  |  |
+| 5. Excluding patients treated for other substance use and psychiatric patients (no such sample; identical) | 12 | 6,649 | 29.4 (7.1–69.5) | 0.1–99.4 | 99.7 |
+| 6. Excluding advocacy or vendor recruitment | 8 | 1,171 | 44.7 (5.5–91.8) | 0.0–99.9 | 99.4 |
+| 7. Journal articles only | 8 | 6,307 | 32.0 (5.7–78.7) | 0.1–99.5 | 99.7 |
+| 8. Excluding n < 100 | 9 | 6,531 | 31.1 (7.1–72.9) | 0.2–99.2 | 99.7 |
+| 9. Inverse-variance model (REML, Hartung–Knapp) | 12 | 6,649 | 28.9 (6.9–69.0) | 0.2–99.1 | 99.5 |
+| 10. Leave-one-out: without Ang 2026 | 11 | 6,549 | 27.4 (5.4–71.2) | 0.1–99.6 | 99.7 |
+| 10. Leave-one-out: without Hill 2025 | 11 | 6,326 | 30.6 (6.2–74.5) | 0.1–99.6 | 99.7 |
+| 10. Leave-one-out: without Nimphae 2025 | 11 | 6,441 | 31.7 (6.6–75.3) | 0.1–99.6 | 99.7 |
+| 10. Leave-one-out: without Koktavá 2024 | 11 | 6,425 | 29.6 (5.9–73.7) | 0.1–99.6 | 99.7 |
+| 10. Leave-one-out: without Rogers 2024 | 11 | 6,254 | 30.6 (6.2–74.6) | 0.1–99.6 | 99.7 |
+| 10. Leave-one-out: without Kunová 2022 | 11 | 6,639 | 27.0 (5.4–70.5) | 0.1–99.5 | 99.7 |
+| 10. Leave-one-out: without Saengmolee 2022 | 11 | 6,621 | 24.4 (5.2–65.8) | 0.1–99.3 | 99.7 |
+| 10. Leave-one-out: without Smith 2022 | 11 | 6,520 | 31.2 (6.4–74.9) | 0.1–99.6 | 99.7 |
+| 10. Leave-one-out: without Garcia-Romeu 2020 | 11 | 3,851 | 35.3 (8.5–76.3) | 0.1–99.6 | 99.6 |
+| 10. Leave-one-out: without Hill 2024 | 11 | 4,588 | 32.5 (6.9–75.7) | 0.1–99.6 | 99.6 |
+| 10. Leave-one-out: without Kanchanasim 2024 | 11 | 6,569 | 38.7 (12.0–74.6) | 0.3–99.2 | 99.6 |
+| 10. Leave-one-out: without Singh 2014 | 11 | 6,356 | 18.6 (7.4–39.6) | 0.6–89.0 | 99.1 |
+| 11. Excluding samples whose main report was obtained by hand (D3) | 9 | 4,215 | 26.4 (11.9–48.7) | 1.7–88.0 | 98.5 |
+
+**Table S2.** Robustness of the levels (post hoc, D7 and D8).
+
+| Analysis | k | n | % (95% CI) | 95% PI |
+|---|---|---|---|---|
+| L1, North America, inverse variance with Hartung-Knapp | 5 | 5,706 | 28.7 (14.5–48.9) | 4.7–76.8 |
+| L2, North America, inverse variance with Hartung-Knapp | 5 | 5,706 | 10.7 (3.5–28.3) | 0.7–68.4 |
+| L3, North America, inverse variance with Hartung-Knapp | 5 | 5,706 | 4.3 (1.0–16.3) | 0.1–60.8 |
+| L1, North America, without the sample restricted to regular users | 4 | 5,311 | 24.7 (16.0–36.1) | 9.1–51.9 |
+| L2, North America, without the sample restricted to regular users | 4 | 5,311 | 9.0 (4.0–19.1) | 1.5–40.0 |
+| L3, North America, without the sample restricted to regular users | 4 | 5,311 | 3.7 (1.2–10.8) | 0.3–32.0 |
+| L2, North America, without the two largest samples | 3 | 847 | 18.8 (16.3–21.5) | 16.3–21.5 |
+| L1, North America, S06 from its companion report (238/357) | 5 | 5,668 | 32.2 (18.1–50.5) | 6.9–75.3 |
+| L1, all samples, with Singh et al. (2019) from its abstract (148/150) | 8 | 6,124 | 44.8 (20.4–72.0) | 2.6–96.1 |
+| L1, all samples, with Singh et al. (2019) from its abstract (149/150) | 8 | 6,124 | 46.2 (19.7–75.1) | 2.0–97.2 |
+| L2, S07 as classified by its author (4/10) | 12 | 6,649 | 27.9 (6.7–67.5) | 0.1–99.3 |
+| L2, S13 restricted to past-3-month users (0/9) | 12 | 6,578 | 32.4 (9.2–69.3) | 0.2–99.1 |
+
+Singh et al. (2019) is known only from its abstract, which gives a share of 99% of 150 people (148 or 149).
+
+**Table S3.** Exploratory moderators of Level 2, one at a time (pre-specified in protocol §15b).
+
+| Moderator | k | OR (95% CI) | p | Note |
+|---|---|---|---|---|
+| Dependence scale vs DSM-5 criteria (ASSIST sample left out) | 11 | 35.44 (4.67–269) | < 0.001 |  |
+| Community vs other samples | 12 | 85.50 (9.96–734) | < 0.001 |  |
+| Current or past-30-day use vs longer reference period | 12 | 20.81 (1.13–383) | 0.041 |  |
+| Traditional leaf vs other products | 12 | 119 (9.62–1,476) | < 0.001 |  |
+| Recruitment through advocacy or vendor channels vs other | 12 | 0.15 (0.01–4.15) | 0.260 |  |
+| Year of data collection (per year) | 10 | 0.56 (0.34–0.92) | 0.022 |  |
+| Mean age (per year) | 12 | 0.95 (0.78–1.15) | 0.600 |  |
+| Percentage male (per 10 points) | 11 | 2.02 (1.03–3.97) | 0.041 |  |
+| JBI item 2, yes vs no | 12 |  |  | no variation between samples |
+| JBI item 6, yes vs no | 12 | 0.18 (0.01–4.63) | 0.300 |  |
+| JBI item 9, yes vs no or unclear | 12 |  |  | a category with one sample |
+| Grey literature vs journal article | 12 | 0.68 (0.02–27.20) | 0.840 |  |
+| Share with non-prescribed opioid use | 3 |  |  | k < 10: not analyzed |
+| Kratom-industry funding | 6 |  |  | k < 10: not analyzed |
+
+Binomial–normal GLMM with one moderator. No correction for multiple comparisons. Community samples, traditional leaf, current use, regular use and dependence scales coincide in largely the same samples. Small-study effects: logit prevalence on 1/√n (inverse-variance model, Hartung–Knapp), slope 9.31, p = 0.36.
+
+**Table S4.** Multilevel model: check with a normal model and cluster-robust inference, and type of instrument.
+
+| Model | Term | OR (95% CI) | p |
+|---|---|---|---|
+| Registered terms, `rma.mv` on logits, CR2 | Southeast Asia vs North America | 1.92 (0.07–52.64) | 0.630 |
+| Registered terms, `rma.mv` on logits, CR2 | Europe vs North America | 2.99 (0.02–362) | 0.410 |
+| Registered terms, `rma.mv` on logits, CR2 | Regular use required vs not | 13.82 (0.56–338) | 0.086 |
+| Registered model | Southeast Asia vs North America | 1.65 (0.11–23.55) | 0.710 |
+| Registered model | Europe vs North America | 2.78 (0.10–79.57) | 0.550 |
+| Registered model | Regular use required vs not | 23.54 (1.99–279) | 0.012 |
+| + dependence scale (KDS, SDS, LDQ) | Southeast Asia vs North America | 0.42 (0.06–2.99) | 0.390 |
+| + dependence scale (KDS, SDS, LDQ) | Europe vs North America | 0.05 (0.00–1.23) | 0.067 |
+| + dependence scale (KDS, SDS, LDQ) | Regular use required vs not | 3.60 (0.57–22.72) | 0.170 |
+| + dependence scale (KDS, SDS, LDQ) | Dependence scale vs other instruments | 93.29 (7.49–1,161) | < 0.001 |
+| + any instrument not based on DSM criteria (scales and ASSIST) | Southeast Asia vs North America | 0.57 (0.03–11.91) | 0.720 |
+| + any instrument not based on DSM criteria (scales and ASSIST) | Europe vs North America | 0.44 (0.01–33.83) | 0.710 |
+| + any instrument not based on DSM criteria (scales and ASSIST) | Regular use required vs not | 16.20 (1.60–164) | 0.018 |
+| + any instrument not based on DSM criteria (scales and ASSIST) | Instrument not based on DSM criteria vs based on them | 7.07 (0.29–173) | 0.230 |
+| Estimates based on DSM criteria only | Southeast Asia vs North America | 1.08 (0.42–2.82) | 0.870 |
+| Estimates based on DSM criteria only | Regular use required vs not | 2.01 (0.77–5.21) | 0.150 |
+
+All models also contain the level. The rows with an instrument term and the model for estimates based on DSM criteria are post hoc (D8).
+
+**Table S5.** Influence diagnostics of the inverse-variance model of Level 2.
+
+| Sample | Weight, % | Studentized residual | Cook's distance |
+|---|---|---|---|
+| Ang 2026 | 8.8 | 0.42 | 0.02 |
+| Hill 2025 | 8.8 | -0.2 | 0.01 |
+| Nimphae 2025 | 8.8 | -0.42 | 0.02 |
+| Koktavá 2024 | 8.8 | -0.01 | 0 |
+| Rogers 2024 | 8.8 | -0.21 | 0.01 |
+| Kunová 2022 | 8.2 | 0.48 | 0.02 |
+| Saengmolee 2022 | 8.4 | 1.07 | 0.11 |
+| Smith 2022 | 8.7 | -0.31 | 0.01 |
+| Garcia-Romeu 2020 | 8.8 | -1.14 | 0.12 |
+| Hill 2024 | 8.8 | -0.57 | 0.04 |
+| Kanchanasim 2024 | 6.6 | -1.5 | 0.13 |
+| Singh 2014 | 6.6 | 3.33 | 0.38 |
+
+No sample met the criteria of `influence.rma.uni` for an influential case.
 

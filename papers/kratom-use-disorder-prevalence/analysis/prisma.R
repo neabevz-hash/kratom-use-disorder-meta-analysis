@@ -11,8 +11,8 @@ fmt <- function(x) prettyNum(x, big.mark = ",")
 
 src_names <- c(pubmed = "PubMed", europepmc = "Europe PMC", openalex = "OpenAlex",
                openalex_non_en = "OpenAlex, non-English queries", s2 = "Semantic Scholar", scopus = "Scopus (API)",
-               crossref = "Crossref", citations = "Reference lists of 7 syntheses", datacite = "DataCite",
-               openaire = "OpenAIRE", core = "CORE")
+               crossref = "Crossref", citations = "Reference lists of seven syntheses", datacite = "DataCite",
+               openaire = "OpenAIRE", core = "CORE", wos = "Web of Science")
 by_src <- unlist(pc$identification$records_per_source)
 src_txt <- paste(sprintf("%s (n = %s)", src_names[names(by_src)], fmt(by_src)), collapse = "\n")
 rb <- pc$identification$removed_before_screening
@@ -30,9 +30,12 @@ prim <- read.csv(file.path(paper, "analysis", "data", "primary.csv"), colClasses
 studies_txt <- sprintf("Studies included in review (n = %d)\nReports of included studies (n = %d)\nIndependent samples (n = %d)\nSamples in the meta-analyses (n = %d)",
                        length(unique(s$study_id)), pc$screening$reports_included, nrow(s), length(unique(prim$sample_id)))
 sc <- pc$screening
+cit <- fromJSON(file.path(paper, "search", "runs", "2026-11-21-citations", "log.json"))
+cit_txt <- sprintf("Citation searching of included reports\n(%d of %d found in OpenAlex):\nrecords (n = %s); not found by the main\nsearch (n = %s); about kratom (n = %d)",
+                   cit$seeds_in_openalex, cit$included_reports, fmt(cit$unique_records_found), fmt(cit$new_not_in_search), cit$new_with_kratom_term)
 boxes <- data.frame(
-  x = c(1, 3, 1, 3, 1, 3, 1, 3, 1), y = c(9, 9, 7, 7, 5, 5, 3, 3, 1), w = 1.9,
-  h = c(2.1, 1.3, 0.7, 0.7, 0.7, 0.7, 0.7, 1.4, 1.0),
+  x = c(1, 3, 1, 3, 1, 3, 1, 3, 1, 3), y = c(9, 9, 7, 7, 5, 5, 3, 3, 1, 1), w = 1.9,
+  h = c(2.25, 1.3, 0.7, 0.7, 0.7, 0.7, 0.7, 1.4, 1.0, 1.0),
   label = c(
     paste0("Records identified (n = ", fmt(pc$identification$records_total), "):\n", src_txt),
     paste0("Records removed before screening:\nDuplicate records (n = ", fmt(pc$identification$duplicates_removed),
@@ -42,13 +45,13 @@ boxes <- data.frame(
     paste0("Records screened\n(n = ", fmt(sc$records_screened), ")"),
     paste0("Records excluded\n(n = ", fmt(sc$records_excluded), ")"),
     paste0("Reports sought for retrieval\n(n = ", fmt(sc$reports_sought), ")"),
-    paste0("Reports not retrieved\n(no open-access full text; n = ", fmt(sc$reports_not_retrieved), ")"),
+    paste0("Reports not retrieved\n(full text not available to the reviewer; n = ", fmt(sc$reports_not_retrieved), ")"),
     paste0("Reports assessed for eligibility\n(n = ", fmt(sc$reports_assessed), ")"),
     paste0("Reports excluded (n = ", fmt(sum(excl)), "):\n", excl_txt),
-    studies_txt), stringsAsFactors = FALSE)
+    studies_txt, cit_txt), stringsAsFactors = FALSE)
 arrows <- data.frame(
-  x = c(1, 1.95, 1, 1.95, 1, 1.95, 1, 1.95), y = c(9 - 1.05, 9, 7 - 0.35, 7, 5 - 0.35, 5, 3 - 0.35, 3),
-  xend = c(1, 2.05, 1, 2.05, 1, 2.05, 1, 2.05), yend = c(7 + 0.35, 9, 5 + 0.35, 7, 3 + 0.35, 5, 1 + 0.5, 3))
+  x = c(1, 1.95, 1, 1.95, 1, 1.95, 1, 1.95, 2.05), y = c(9 - 1.125, 9, 7 - 0.35, 7, 5 - 0.35, 5, 3 - 0.35, 3, 1),
+  xend = c(1, 2.05, 1, 2.05, 1, 2.05, 1, 2.05, 1.95), yend = c(7 + 0.35, 9, 5 + 0.35, 7, 3 + 0.35, 5, 1 + 0.5, 3, 1))
 p <- ggplot() +
   geom_rect(data = boxes, aes(xmin = x - w / 2, xmax = x + w / 2, ymin = y - h / 2, ymax = y + h / 2),
             fill = "white", colour = "black", linewidth = 0.3) +

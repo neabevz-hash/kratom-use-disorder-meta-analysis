@@ -1,0 +1,24 @@
+rec_id,decision,reason,note,first_author,year,title,doi
+W0006,not_retrieved,,,Amal,2026,Kratom's Health Outcomes and Perceived Abuse Potential in the Context of Poly-Drug Use in Malaysia,10.1080/07347324.2026.2768521
+W0016,excluded_title,E5_design,"Case report, case series, poison centre data or pharmacokinetic study by its title",Farooq,2026,Gastrointestinal Manifestations of 7-Hydroxymitragynine Withdrawal,10.14309/01.ajg.0001228536.63504.a3
+W0028,excluded_title,E5_design,"Case report, case series, poison centre data or pharmacokinetic study by its title",Khatib,2026,Adolescent 7-hydroxymitragynine withdrawal,
+W0041,not_retrieved,,Conference abstract,McCoy,2026,Prevalence of Kratom and Hemp-Derived Cannabinoid Use Among College Students in Texas,
+W0051,not_eligible,E4_no_dependence_measure,ASSIST items on use only,Shukor,2026,Risk and protective factors of substance use among Malaysian males aged 15-40: A socio-psychiatric epidemiological study,10.1371/journal.pone.0360927
+W0052,not_retrieved,,"Smith 2026, users of 7-hydroxymitragynine products",Smith,2026,Toward an Understanding of 7-Hydroxymitragynine (7-OH) Products: Initial Characterization of Use Patterns and Consumer Perceptions,10.1037/pha0000870
+W0053,not_retrieved,,Conference abstract,Smith,2026,WHEN A BOTANICAL BREAKS BAD: INITIAL CHARACTERIZATION OF 7-HYDROXYMITRAGYNINE (7-OH) PRODUCT USE AMONG US CONSUMERS,
+W0095,duplicate_record,,R1604,Deebel,2023,OVER THE COUNTER KRATOM USE AND ITS IMPLICATIONS ON EJACULATORY DYSFUNCTION,
+W0106,not_retrieved,,Conference abstract,Smith,2023,"Physiological, Subjective, and Cognitive Effects From a Typical Morning ""Dose"" of Kratom Among Adults Who Use Regularly: Findings From a Direct-Observation Pilot Study",
+W0116,not_retrieved,,Conference abstract,Patel,2022,"Kratom Dependence, Can We Call It Use Disorder?",
+W0133,not_retrieved,,Conference abstract,Smith,2021,"Opioid, Cup of Coffee, or Antidepressant? The Perceived Functions of Kratom Among Current and Former Users",
+W0139,not_retrieved,,Conference abstract,Henningfield,2020,Patterns and Reasons for Kratom Use Assessed by a Consumer Survey and Social Media Monitoring,
+W0153,excluded_title,E5_design,"Case report, case series, poison centre data or pharmacokinetic study by its title",Davidson,2019,A comparative analysis of Kratom abuse in Thailand and the United States from 2010-2017,
+W0158,not_retrieved,,Conference abstract,Hodgman,2019,Familiarity and use of alternative substances for opioid use disorder,
+W0167,excluded_title,E5_design,"Case report, case series, poison centre data or pharmacokinetic study by its title",Hartwell,2018,Kratom (Mitragynine) Use on the Rise: A Case Series from a VA Substance Treatment and Recovery Program,
+W0179,not_retrieved,,Conference abstract,Grundmann,2017,Kratom from the user perspective - results from an online survey,
+W0187,not_retrieved,,Conference abstract,Scanlon,2016,Presentation and Management of Kratom Dependence and Withdrawal,
+W0192,not_eligible,E4_no_dependence_measure,Kratom counted within any opioid use; no dependence measure,Wickersham,2016,Patterns of substance use and correlates of lifetime and active injection drug use among women in Malaysia,10.3109/00952990.2015.1101467
+W0207,duplicate_record,,R3551,Trakulsrichai,2015,Pharmacokinetics of mitragynine in man,10.2147/dddt.579658
+W0210,duplicate_record,,R3634,Saingam,2014,EFFECT OF KRATHOM (MITRAGYNA SPECIOSA KORTH.) USE AMONG TRADITIONAL USERS IN SOUTHERN THAILAND,
+W0211,excluded_title,E5_design,"Case report, case series, poison centre data or pharmacokinetic study by its title",Trakulsrichai,2014,Pharmacokinetic study of mitragynine in Kratom abuse,
+W0237,excluded_title,E5_design,"Case report, case series, poison centre data or pharmacokinetic study by its title",Weibrecht,2008,Self-treatment of chronic pain and opioid withdrawal with kratom,
+W0256,duplicate_record,,R4247,SUWANLERT,1975,STUDY OF KRATOM EATERS IN THAILAND,

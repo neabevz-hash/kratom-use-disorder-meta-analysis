@@ -1,0 +1,13 @@
+sample_id,sample,rstudent,cook_d,weight,influential
+S01,Ang 2026,0.42,0.02,8.8,FALSE
+S02,Hill 2025,-0.2,0.01,8.8,FALSE
+S03,Nimphae 2025,-0.42,0.02,8.8,FALSE
+S05,Koktavá 2024,-0.01,0,8.8,FALSE
+S06,Rogers 2024,-0.21,0.01,8.8,FALSE
+S07,Kunová 2022,0.48,0.02,8.2,FALSE
+S08,Saengmolee 2022,1.07,0.11,8.4,FALSE
+S09,Smith 2022,-0.31,0.01,8.7,FALSE
+S10,Garcia-Romeu 2020,-1.14,0.12,8.8,FALSE
+S11,Hill 2024,-0.57,0.04,8.8,FALSE
+S13,Kanchanasim 2024,-1.5,0.13,6.6,FALSE
+S14,Singh 2014,3.33,0.38,6.6,FALSE

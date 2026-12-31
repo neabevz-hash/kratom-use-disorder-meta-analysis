@@ -19,11 +19,13 @@ Final search started 2026-11-21 15:04:44 (UTC) with the frozen code of protocol 
 | OpenAIRE Graph | API; research products of type publication | 2026-11-21T15:08:20+00:00 | 2,447 |
 | CORE | API v3 (authenticated); title or abstract phrases | 2026-11-21T15:17:36+00:00 | 2,308 |
 | Reference lists of seven syntheses | OpenAlex referenced_works; records with a kratom term | 2026-11-21T15:18:55+00:00 | 190 |
+| Web of Science Core Collection, all editions | web interface; topic search; added after the main search (S1, D5) | 2026-12-30 09:32 | 1,611 |
 
 **Query strings as sent** (from `search/runs/2026-11-21/search_log.json`):
 
 - PubMed: `"kratom"[tiab] OR "kratoms"[tiab] OR "krathom"[tiab] OR "kratum"[tiab] OR "ketum"[tiab] OR "kakuam"[tiab] OR "biak-biak"[tiab] OR "Mitragyna speciosa"[tiab] OR "mitragynine"[tiab] OR "7-hydroxymitragynine"[tiab] OR "mitragynine pseudoindoxyl"[tiab] OR "Mitragyna"[Mesh] OR kratom*[tiab]`
 - Scopus: `TITLE-ABS-KEY(kratom OR krathom OR kratum OR ketum OR kakuam OR "biak-biak" OR "mitragyna speciosa" OR mitragynine OR "7-hydroxymitragynine")`
+- Web of Science: `TS=(kratom OR kratoms OR krathom OR kratum OR ketum OR kakuam OR "biak-biak" OR "mitragyna speciosa" OR mitragynine OR "7-hydroxymitragynine")`
 - Europe PMC: `TITLE_ABS:"kratom" OR TITLE_ABS:"kratoms" OR TITLE_ABS:"krathom" OR TITLE_ABS:"kratum" OR TITLE_ABS:"ketum" OR TITLE_ABS:"kakuam" OR TITLE_ABS:"biak-biak" OR TITLE_ABS:"Mitragyna speciosa" OR TITLE_ABS:"mitragynine" OR TITLE_ABS:"7-hydroxymitragynine" OR TITLE_ABS:"mitragynine pseudoindoxyl"`
 - Semantic Scholar: `"kratom" / "kratoms" / "krathom" / "kratum" / "ketum" / "kakuam" / "biak-biak" / "Mitragyna speciosa" / "mitragynine" / "7-hydroxymitragynine" / "mitragynine pseudoindoxyl"`
 - DataCite: `titles.title:("kratom" OR "kratoms" OR "krathom" OR "kratum" OR "ketum" OR "kakuam" OR "biak-biak" OR "Mitragyna speciosa" OR "mitragynine" OR "7-hydroxymitragynine" OR "mitragynine pseudoindoxyl") OR descriptions.description:("kratom" OR "kratoms" OR "krathom" OR "kratum" OR "ketum" OR "kakuam" OR "biak-biak" OR "Mitragyna speciosa" OR "mitragynine" OR "7-hydroxymitragynine" OR "mitragynine pseudoindoxyl") OR subjects.subject:("kratom" OR "kratoms" OR "krathom" OR "kratum" OR "ketum" OR "kakuam" OR "biak-biak" OR "Mitragyna speciosa" OR "mitragynine" OR "7-hydroxymitragynine" OR "mitragynine pseudoindoxyl")`
@@ -33,11 +35,15 @@ Final search started 2026-11-21 15:04:44 (UTC) with the frozen code of protocol 
 - CORE: `title:"kratom" OR abstract:"kratom"` (1400); `title:"krathom" OR abstract:"krathom"` (5); `title:"ketum" OR abstract:"ketum"` (277); `title:"Mitragyna speciosa" OR abstract:"Mitragyna speciosa"` (1035); `title:"mitragynine" OR abstract:"mitragynine"` (826)
 - Reference lists of seven syntheses (DOIs): 10.1080/15332640.2026.2706579; 10.1159/000539338; 10.1080/00952990.2025.2609965; 10.1080/02791072.2025.2465797; 10.1080/10826084.2026.2697988; 10.1016/j.drugalcdep.2017.10.012; 10.1080/02791072.2018.1562133.
 
-**De-duplication and removal by rule** (`search/dedup.py`):
+**De-duplication and removal by rule, main search** (`search/dedup.py`):
 
 - Records identified: 17,526; unique after de-duplication on DOI, PMID and normalized title: 4,383 (13,143 duplicates).
 - Removed by rule: 118 records typed as non-study by every source, 33 vendor advertisements, and records without a concept B term.
 - Records screened: 2,304.
+
+**Web of Science** (`search/wos_update.py`, same rules): 1,611 records, 1,355 duplicates, 256 new. Of the new records, 132 had no concept B term and 124 were screened, with 9 records of the main search that the rules had removed for want of an abstract. 17 records excluded in November without an abstract were read again with it. At least one model kept 23 records; the author identified 4 as duplicates and excluded 6; 13 reports were sought, 11 were not obtained and 2 were not eligible.
+
+**Not searched:** PsycINFO and Embase (no access).
 
 **Benchmark recall.** 9 studies of people who use kratom that assessed use disorder or dependence, from the reference lists of earlier reviews: 9 of 9 were in the screening list.
 

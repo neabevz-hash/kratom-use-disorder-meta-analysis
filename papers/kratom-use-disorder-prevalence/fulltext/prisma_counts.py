@@ -22,6 +22,7 @@ REASON_LABEL = {"E5_design": "design (review, qualitative without counts, case s
                 "E3_distribution_cutoff": "cut-off from the sample's own distribution",
                 "no_extractable_counts": "no extractable counts", "E6_duplicate": "duplicate or component of another report",
                 "other": "other"}
+WOS = PAPER / "search" / "runs" / "2026-12-30-wos" / "log.json"   # D5: Web of Science added on 2026-12-30
 
 
 def main():
@@ -52,6 +53,35 @@ def main():
         "check": {"retrieved_with_r1_decision": sum(1 for r in retrieved if r["rec_id"] in ft),
                   "retrieved": len(retrieved), "linked_components": len(linked)},
     }
+    # D5: Web of Science. Records screened: new records with a concept B term, and records removed by rule in November
+    # that have such a term once Web of Science supplies the abstract. Seventeen double exclusions were read again with
+    # their abstract; they are in the count of November already.
+    w = json.loads(WOS.read_text(encoding="utf-8"))
+    wd = list(csv.DictReader((HERE / "decisions" / "ft_wos_R1.csv").open(encoding="utf-8")))
+    n = Counter(r["decision"] for r in wd)
+    resc = w["to_screen"]["rescued"]
+    d, sc = out["identification"], out["screening"]
+    d["records_per_source"]["wos"] = w["records"]
+    d["records_total"] += w["records"]
+    d["duplicates_removed"] += w["records"] - w["new_records"]
+    d["removed_before_screening"]["outside_concept_b"] += w["new_outside_concept_b"] - resc
+    sought = n["not_eligible"] + n["not_retrieved"]
+    screened = w["to_screen"]["new"] + resc
+    sc["records_screened"] += screened
+    sc["records_excluded"] += screened - sought
+    sc["reports_sought"] += sought
+    sc["reports_not_retrieved"] += n["not_retrieved"]
+    sc["reports_assessed"] += n["not_eligible"]
+    for r in wd:
+        if r["decision"] == "not_eligible":
+            sc["reports_excluded"][REASON_LABEL[r["reason"]]] += 1
+    b = d["removed_before_screening"]
+    assert d["records_total"] - d["duplicates_removed"] - sum(b.values()) == sc["records_screened"]
+    assert sc["records_screened"] - sc["records_excluded"] == sc["reports_sought"]
+    assert sc["reports_sought"] - sc["reports_not_retrieved"] == sc["reports_assessed"]
+    assert sc["reports_assessed"] - sum(sc["reports_excluded"].values()) == sc["reports_included"]
+    out["wos"] = {"records": w["records"], "found_in_main_search": w["records"] - w["new_records"], "new": w["new_records"],
+                  "screened": screened, "screened_again_with_abstract": w["to_screen"]["abstract"], "kept_by_a_model": len(wd), **n}
     (HERE / "prisma_counts.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(out, ensure_ascii=False, indent=2))
 

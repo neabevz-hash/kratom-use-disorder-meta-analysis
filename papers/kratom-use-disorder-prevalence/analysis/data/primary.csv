@@ -17,9 +17,10 @@ S09,L1,L1,DSM-5-SUD,past 12 months,38,129,29.5,direct,E057,Smith,2022,USA,North 
 S09,L2,L2,DSM-5-SUD,past 12 months,20,129,15.5,sum of bands,E060+E061,Smith,2022,USA,North America,online_consumers,online opt-in,general,lifetime any,no,commercial powder or capsules,129,journal,NR,no,yes,yes
 S09,L3,L3,DSM-5-SUD,past 12 months,11,129,8.5,direct,E061,Smith,2022,USA,North America,online_consumers,online opt-in,general,lifetime any,no,commercial powder or capsules,129,journal,NR,no,yes,yes
 S10,L1,L1,DSM-5-SUD,past 12 months,344,2798,12.3,n minus below,E073,Garcia-Romeu,2020,USA,North America,online_consumers,online opt-in,advocacy or vendor channels,past 12 months,no,mixed,2798,journal,NR,no,yes,no
-S10,L2,L2,DSM-5-SUD,past 12 months,56,2798,2.0,direct,E072,Garcia-Romeu,2020,USA,North America,online_consumers,online opt-in,advocacy or vendor channels,past 12 months,no,mixed,2798,journal,NR,no,yes,no
+S10,L2,L2,DSM-5-SUD,past 12 months,68,2798,2.4,direct,E072,Garcia-Romeu,2020,USA,North America,online_consumers,online opt-in,advocacy or vendor channels,past 12 months,no,mixed,2798,journal,NR,no,yes,no
+S10,L3,L3,DSM-5-SUD,past 12 months,17,2798,0.6,direct,E101,Garcia-Romeu,2020,USA,North America,online_consumers,online opt-in,advocacy or vendor channels,past 12 months,no,mixed,2798,journal,NR,no,yes,no
 S11,L1,L1,DSM-5-SUD,NR,525,2061,25.5,direct,E074,Hill,2024,USA,North America,online_consumers,online opt-in,advocacy or vendor channels,current,no,mixed,2061,journal,9.1,no,yes,no
 S11,L2,L2,DSM-5-SUD,NR,178,2061,8.6,sum of bands,E077+E078,Hill,2024,USA,North America,online_consumers,online opt-in,advocacy or vendor channels,current,no,mixed,2061,journal,9.1,no,yes,no
 S11,L3,L3,DSM-5-SUD,NR,73,2061,3.5,direct,E078,Hill,2024,USA,North America,online_consumers,online opt-in,advocacy or vendor channels,current,no,mixed,2061,journal,9.1,no,yes,no
-S13,L2,L2-screen,ASSIST,current,0,80,0.0,direct,E092,Kanchanasim,2026,THA,Southeast Asia,other,convenience,general,lifetime any,no,mixed,80,thesis,NR,no,no,unclear
+S13,L2,L2-screen,ASSIST,current,0,80,0.0,direct,E092,Kanchanasim,2024,THA,Southeast Asia,other,convenience,general,lifetime any,no,mixed,80,thesis,NR,no,no,unclear
 S14,L2,L2-scale,LDQ,NR,293,293,100.0,sum of bands,E096+E097,Singh,2014,MYS,Southeast Asia,community_users,convenience,general,current,Kratom use for at least 6 months (users of <6 months excluded); described as drinking kratom several times per day for >6 months,traditional leaf,293,journal,0,no,no,unclear

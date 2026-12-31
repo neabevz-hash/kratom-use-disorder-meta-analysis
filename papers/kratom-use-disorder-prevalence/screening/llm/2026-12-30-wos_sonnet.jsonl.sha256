@@ -1,0 +1,8 @@
+{
+  "file": "2026-12-30-wos_sonnet.jsonl",
+  "sha256": "f366ef947d7dbebd2a3cf620be8a31f46955c76dddc295e1a69e586758e68d51",
+  "records": 150,
+  "written_at_utc": "2026-12-30T08:48:24+00:00",
+  "model": "claude-sonnet-5-5",
+  "system_prompt_sha": "3fa0bea1e133dcdd"
+}

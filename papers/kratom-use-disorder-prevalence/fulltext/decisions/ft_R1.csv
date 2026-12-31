@@ -86,3 +86,7 @@ R0243,84,ft_R1_03.md,=+,eligible,,,,+
 R0815,85,ft_R1_03.md,-7,not_eligible,no_extractable_counts,"только модельные условные вероятности LCA (Pc), нет наблюдаемой доли с порогом",,?
 R3074,86,ft_R1_03.md,=-7,not_eligible,no_extractable_counts,,,-7
 R3541,87,ft_R1_03.md,=-4,not_eligible,E4_no_dependence_measure,,,-4
+R2465,,"D5, confirmed in chat",=-,not_eligible,E4_no_dependence_measure,"DAST-10 rates consequences of drug use in general, not of kratom",,-
+R2964,,"D5, confirmed in chat",=-,not_eligible,E4_no_dependence_measure,Reasons for use by region; no dependence measure for kratom,,-
+R3076,,"D5, confirmed in chat",=-,not_eligible,E4_no_dependence_measure,National surveys of use; no dependence measure,,-
+R4247,,"D5, confirmed in chat",=-,not_eligible,E1_selected_sample,"Thirty cases of kratom addiction and five psychotic patients, selected for addiction",,-

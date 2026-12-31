@@ -11,35 +11,48 @@
       "citations": 190,
       "datacite": 817,
       "openaire": 2447,
-      "core": 2308
+      "core": 2308,
+      "wos": 1611
     },
-    "records_total": 17526,
-    "duplicates_removed": 13143,
+    "records_total": 19137,
+    "duplicates_removed": 14498,
     "removed_before_screening": {
       "non_study_records": 118,
       "vendor_advertising": 33,
-      "outside_concept_b": 1928
+      "outside_concept_b": 2051
     }
   },
   "screening": {
-    "records_screened": 2304,
-    "records_excluded": 2069,
-    "reports_sought": 235,
-    "reports_not_retrieved": 141,
-    "reports_assessed": 94,
+    "records_screened": 2437,
+    "records_excluded": 2189,
+    "reports_sought": 248,
+    "reports_not_retrieved": 148,
+    "reports_assessed": 100,
     "reports_excluded": {
-      "no use-disorder or dependence measure for kratom": 42,
+      "no use-disorder or dependence measure for kratom": 47,
       "design (review, qualitative without counts, case series, preclinical)": 9,
       "no extractable counts": 9,
       "no estimate for people who use kratom": 8,
       "duplicate or component of another report": 7,
-      "sample recruited because of kratom problems": 1
+      "sample recruited because of kratom problems": 2
     },
     "reports_included": 18
   },
   "check": {
-    "retrieved_with_r1_decision": 87,
-    "retrieved": 87,
+    "retrieved_with_r1_decision": 91,
+    "retrieved": 91,
     "linked_components": 7
+  },
+  "wos": {
+    "records": 1611,
+    "found_in_main_search": 1355,
+    "new": 256,
+    "screened": 133,
+    "screened_again_with_abstract": 17,
+    "kept_by_a_model": 23,
+    "not_retrieved": 11,
+    "excluded_title": 6,
+    "not_eligible": 2,
+    "duplicate_record": 4
   }
 }

@@ -1,0 +1,26 @@
+model,term,OR,lo,hi,p,n_samples
+registered model,(Intercept),0.23,0.04,1.4,0.11,13
+registered model,level3L2,0.26,0.23,0.3,4.9999999999999985e-107,13
+registered model,level3L3,0.09,0.08,0.11,1.1999999999999996e-165,13
+registered model,region3Southeast Asia,1.65,0.11,23.55,0.71,13
+registered model,region3Europe,2.78,0.1,79.57,0.55,13
+registered model,regularyes,23.54,1.99,279.18,0.012,13
+"+ dependence scale (KDS, SDS, LDQ)",(Intercept),0.34,0.11,1.1,0.073,13
+"+ dependence scale (KDS, SDS, LDQ)",level3L2,0.26,0.23,0.29,1.4999999999999995e-107,13
+"+ dependence scale (KDS, SDS, LDQ)",level3L3,0.09,0.08,0.11,9.099999999999997e-166,13
+"+ dependence scale (KDS, SDS, LDQ)",region3Southeast Asia,0.42,0.06,2.99,0.39,13
+"+ dependence scale (KDS, SDS, LDQ)",region3Europe,0.05,0,1.23,0.067,13
+"+ dependence scale (KDS, SDS, LDQ)",regularyes,3.6,0.57,22.72,0.17,13
+"+ dependence scale (KDS, SDS, LDQ)",scaleyes,93.29,7.49,1161.22,4.2e-4,13
++ any instrument not based on DSM criteria (scales and ASSIST),(Intercept),0.25,0.05,1.3,0.1,13
++ any instrument not based on DSM criteria (scales and ASSIST),level3L2,0.26,0.23,0.29,3.499999999999999e-107,13
++ any instrument not based on DSM criteria (scales and ASSIST),level3L3,0.09,0.08,0.11,1.0999999999999997e-165,13
++ any instrument not based on DSM criteria (scales and ASSIST),region3Southeast Asia,0.57,0.03,11.91,0.72,13
++ any instrument not based on DSM criteria (scales and ASSIST),region3Europe,0.44,0.01,33.83,0.71,13
++ any instrument not based on DSM criteria (scales and ASSIST),regularyes,16.2,1.6,163.57,0.018,13
++ any instrument not based on DSM criteria (scales and ASSIST),non_dsmyes,7.07,0.29,173.26,0.23,13
+estimates based on DSM criteria only,(Intercept),0.38,0.23,0.64,2.4e-4,7
+estimates based on DSM criteria only,level3L2,0.26,0.23,0.3,4.499999999999999e-107,7
+estimates based on DSM criteria only,level3L3,0.09,0.08,0.11,1.5999999999999996e-165,7
+estimates based on DSM criteria only,region3Southeast Asia,1.08,0.42,2.82,0.87,7
+estimates based on DSM criteria only,regularyes,2.01,0.77,5.21,0.15,7

@@ -1,4 +1,4 @@
-**Supplementary File S7.** Verified estimates (every category as published; `forms/estimates.csv`)
+**Supplementary File S7.** Extracted estimates (every category as published; `forms/estimates.csv`)
 
 | Estimate | Sample | Subgroup | Instrument | Threshold | Cumulative | Level | Time frame | Cases | n | Location |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -73,8 +73,8 @@
 | E069 | S09 | female | DSM-5-SUD | DSM-5 criteria>=2 (current past-year KUD) | yes | L1 | past 12 months | 13 | 67 | R2149, Table 1 (Female row) |
 | E070 | S09 | male | DSM-5-SUD | DSM-5 criteria>=2 (current past-year KUD) | yes | L1 | past 12 months | 25 | 62 | R2149, Table 1 (Female row) |
 | E071 | S09 | past-30-day kratom users | DSM-5-SUD | DSM-5 criteria>=2 (current past-year KUD) | yes | L1 | past 12 months | 25 | 56 | R2149, Table 1 (Kratom past-30-day row) |
-| E072 | S10 | all | DSM-5-SUD | DSM-5 criteria>=4 (moderate or severe) of 0-11 | yes | L2 | past 12 months | 56 | 2798 | Abstract, Results |
-| E073 | S10 | all | DSM-5-SUD | DSM-5 criteria 0-1 (none) of 0-11 | no | below | past 12 months | 2454 | 2798 | Results, Symptoms of withdrawal following kratom abstinence |
+| E072 | S10 | all | DSM-5-SUD | DSM-5 criteria>=4 (moderate or severe) of 0-11 | yes | L2 | past 12 months | 68 | 2798 | Table 2 |
+| E073 | S10 | all | DSM-5-SUD | DSM-5 criteria 0-1 (none) of 0-11 | no | below | past 12 months | 2454 | 2798 | Table 2 |
 | E074 | S11 | all | DSM-5-SUD | DSM-5 criteria>=2 of 11 | yes | L1 | NR | 525 | 2061 | Page 2, Results; Table 1 header; Abstract |
 | E075 | S11 | all | DSM-5-SUD | DSM-5 criteria 0-1 (none) | no | below | NR | 1536 | 2061 | Page 3, Table 1 header |
 | E076 | S11 | all | DSM-5-SUD | DSM-5 criteria 2-3 (mild) | no | L1 | NR | 347 | 2061 | Page 3, Table 2 (Severity); Page 2, Results |
@@ -100,3 +100,6 @@
 | E096 | S14 | all | LDQ | LDQ moderate band (cut-offs not reported) of 0-30 | no | L2-scale | NR | 132 | 293 | Page 3, 3.4 Kratom dependence; Abstract |
 | E097 | S14 | all | LDQ | LDQ severe (high) band (cut-off not reported) of 0-30 | yes | not_levelled | NR | 161 | 293 | Page 3, 3.4 Kratom dependence; Abstract; R3754 Abstract |
 | E098 | S14 | all | adhoc | Self-claimed dependence on kratom (all respondents) | yes | not_levelled | NR | 293 | 293 | Page 3, 3.4; Page 4, Discussion |
+| E099 | S10 | all | DSM-5-SUD | DSM-5 criteria 2-3 (mild) | no | L1 | past 12 months | 276 | 2798 | Table 2 |
+| E100 | S10 | all | DSM-5-SUD | DSM-5 criteria 4-5 (moderate) | no | L2 | past 12 months | 51 | 2798 | Table 2 |
+| E101 | S10 | all | DSM-5-SUD | DSM-5 criteria>=6 (severe) | yes | L3 | past 12 months | 17 | 2798 | Table 2 |

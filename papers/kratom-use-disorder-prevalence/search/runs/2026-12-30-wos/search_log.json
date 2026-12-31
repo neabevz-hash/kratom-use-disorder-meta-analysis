@@ -1,0 +1,9 @@
+{
+ "database": "Web of Science Core Collection, all editions (web interface, access through Turan University)",
+ "query": "TS=(kratom OR kratoms OR krathom OR kratum OR ketum OR kakuam OR \"biak-biak\" OR \"mitragyna speciosa\" OR mitragynine OR \"7-hydroxymitragynine\")",
+ "limits": "none",
+ "date": "2026-12-30",
+ "exported_utc": "09:32",
+ "records": 1611,
+ "exports": "RIS, Author/Title/Source/Abstract: records 1-1000 and 1001-1611"
+}

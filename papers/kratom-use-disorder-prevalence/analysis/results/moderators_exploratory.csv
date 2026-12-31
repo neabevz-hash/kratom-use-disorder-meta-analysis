@@ -1,0 +1,15 @@
+moderator,k,OR,lo,hi,p,note
+Dependence scale vs DSM-5 criteria (ASSIST sample left out),11,35.44,4.67,268.65,5.6e-4,
+Community vs other samples,12,85.5,9.96,734.02,5e-5,
+Current or past-30-day use vs longer reference period,12,20.81,1.13,383.07,0.041,
+Traditional leaf vs other products,12,119.17,9.62,1475.58,2e-4,
+Recruitment through advocacy or vendor channels vs other,12,0.15,0.01,4.15,0.26,
+Year of data collection (per year),10,0.56,0.34,0.92,0.022,
+Mean age (per year),12,0.95,0.78,1.15,0.6,
+Percentage male (per 10 points),11,2.02,1.03,3.97,0.041,
+"JBI item 2, yes vs no",12,NA,NA,NA,NA,no variation between samples
+"JBI item 6, yes vs no",12,0.18,0.01,4.63,0.3,
+"JBI item 9, yes vs no or unclear",12,NA,NA,NA,NA,a category with one sample
+Grey literature vs journal article,12,0.68,0.02,27.2,0.84,
+Share with non-prescribed opioid use,3,NA,NA,NA,NA,k < 10: not analyzed
+Kratom-industry funding,6,NA,NA,NA,NA,k < 10: not analyzed

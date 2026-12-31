@@ -151,7 +151,7 @@ R2379,10.3389/fphar.2021.723567,retrieved,europepmc_xml,https://www.ebi.ac.uk/eu
 R2380,10.1080/08897077.2021.1876809,not retrieved,,,0,,,epmc:no pmcid | core:112822470 none; core:doi none | record:blocked | pass2: html:no OA location,2026-11-22T05:54:52+00:00
 R2451,10.1080/14659891.2021.1999513,not retrieved,,,0,,,epmc:no pmcid | core:235322070 none; core:doi none | record:blocked | pass2: html:no OA location,2026-11-22T05:54:56+00:00
 R2456,10.3389/fphar.2021.789075,retrieved,pdf,https://www.frontiersin.org/articles/10.3389/fphar.2021.789075/pdf,70342,14,fe2a7e2a82205b7af5846321ef35ac0091cb8b51f7c1680656217814ce7af326,epmc:PMC8721145 no xml | core:156360647 none; core:234844154 none; core:doi none | unpaywall:pdf,2026-11-22T05:54:57+00:00
-R2465,10.1111/add.15082,not retrieved,,,0,,,epmc:no pmcid | core:doi none | record:blocked | pass2: html:no OA location,2026-11-22T05:55:00+00:00
+R2465,10.1111/add.15082,retrieved,university_access,https://doi.org/10.1111/add.15082,26875,6,967c761aab9e352579030ca521bef758e51033b7857b9e847aad893b6ff1ee9f,"epmc:no pmcid | core:doi none | record:blocked | pass2: html:no OA location | D5: Wiley through Turan University, saved by R1",2026-12-31
 R2491,,not retrieved,,,0,,,epmc:no id | core:title none | pdf:no candidates,2026-11-22T05:55:00+00:00
 R2516,10.4088/pcc.21br02930,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC8647372/,4182,,66fd1f1078d41b65b0aff3c0ccf4d8ed62f96ae82f0bbf192e4b5c729e4458a3,epmc:PMC8647372 no xml | core:237491956 none; core:doi none | unpaywall:blocked; europepmc_render:blocked; record:blocked | pass2: html:blocked;pmc_efetch:PMC8647372,2026-11-22T06:11:40+00:00
 R2551,10.17504/protocols.io.bfuwjnxe,retrieved,pdf,https://www.protocols.io/view/lipid-profile-of-regular-kratom-mitragyna-speciosa-bfuwjnxe.pdf,6370,4,210f2a852e7ce97b60cff3dfb6d0a1a73cadb0fdb144caf00a6101978599d06d,epmc:no pmcid | core:246363258 none; core:doi none | unpaywall:pdf,2026-11-22T05:55:06+00:00
@@ -174,7 +174,7 @@ R2844,,retrieved,manual_pdf,saved by R1 from a browser,31392,6,2f5a96819edd6ec99
 R2883,10.1016/j.drugalcdep.2019.05.005,not retrieved,,,0,,,epmc:no pmcid | core:272101020 none; core:doi none | record:not pdf (200) | pass2: html:no OA location,2026-11-22T05:56:34+00:00
 R2897,10.58837/chula.cmj.63.3.6,not retrieved,,,0,,,epmc:no pmcid | core:doi none | unpaywall:blocked; unpaywall:not pdf (200); record:not pdf (200); landing:not pdf (200) | pass2: html:blocked; html:not a full article (2878 chars); html:not a full article (2563 chars);direct:blocked,2026-11-22T05:56:36+00:00
 R2945,10.1016/j.ajp.2019.07.008,not retrieved,,,0,,,epmc:no pmcid | core:272039961 none; core:doi none | record:not pdf (200) | pass2: html:no OA location,2026-11-22T05:56:37+00:00
-R2964,10.1002/hup.2709,not retrieved,,,0,,,epmc:no pmcid | core:92321603 none; core:doi none | record:blocked | pass2: html:no OA location,2026-11-22T05:57:07+00:00
+R2964,10.1002/hup.2709,retrieved,university_access,https://doi.org/10.1002/hup.2709,34050,7,61ae4c9cc14497430f342e86dc6ae53b984233f66134a90f19f950cb79311903,"epmc:no pmcid | core:92321603 none; core:doi none | record:blocked | pass2: html:no OA location | D5: Wiley through Turan University, saved by R1",2026-12-31
 R2988,10.1109/chase48038.2019.00028,not retrieved,,,0,,,epmc:no pmcid | core:doi none | record:not pdf (202) | pass2: html:no OA location,2026-11-22T05:57:17+00:00
 R2995,10.1016/j.jep.2019.111876,not retrieved,,,0,,,epmc:no pmcid | core:273214411 none; core:doi none | record:not pdf (200) | pass2: html:no OA location,2026-11-22T05:57:18+00:00
 R2996,10.1016/j.annemergmed.2019.08.292,not retrieved,,,0,,,epmc:no pmcid | core:270459954 none; core:doi none | record:not pdf (200) | pass2: html:no OA location,2026-11-22T05:57:40+00:00
@@ -186,7 +186,7 @@ R3004,10.1080/02791072.2019.1597224,retrieved,pmc_efetch,https://pmc.ncbi.nlm.ni
 R3046,,not retrieved,,,0,,,epmc:no id | core:title none | pdf:no candidates,2026-11-22T05:58:19+00:00
 R3063,,not retrieved,,,0,,,epmc:no id | core:82905928 none; core:title none | pdf:no candidates,2026-11-22T05:58:22+00:00
 R3074,,retrieved,manual_pdf,saved by R1 from a browser,174822,94,233781f4b948cb51402ba55b370e430d657bebb18a40727271119cdea6ec382f,epmc:no id | core:399754536 none; core:87225799 none; core:title none | record:blocked | manual_pdf ok,2026-11-22T15:10:14+00:00
-R3076,10.1111/dar.12689,not retrieved,,,0,,,epmc:no pmcid | core:doi none | record:blocked | pass2: html:no OA location,2026-11-22T05:58:44+00:00
+R3076,10.1111/dar.12689,retrieved,university_access,https://doi.org/10.1111/dar.12689,24061,6,ff0bfc900a8eb5cb8ebe7a676e84c31d0820742cacc4cdd457baadc32cc1a5d4,"epmc:no pmcid | core:doi none | record:blocked | pass2: html:no OA location | D5: Wiley through Turan University, saved by R1",2026-12-31
 R3133,10.5281/zenodo.2586234,retrieved,pdf,https://zenodo.org/api/records/2586235/files/15-Koh.pdf/content,28906,4,0bb0bef58c7adecd9f4ba9eadd9ece46ab9dd8668184daf5efa16b835c118ced,epmc:no pmcid | core:28082465 none; core:340048967 none; core:doi none | zenodo:pdf,2026-11-22T05:58:50+00:00
 R3142,10.1080/14659891.2018.1436599,not retrieved,,,0,,,epmc:no pmcid | core:87838535 none; core:doi none | record:blocked | pass2: html:no OA location,2026-11-22T05:58:55+00:00
 R3174,10.1016/j.jep.2018.04.005,not retrieved,,,0,,,epmc:no pmcid | core:198091370 none; core:doi none | record:not pdf (200) | pass2: html:no OA location,2026-11-22T05:58:56+00:00
@@ -232,5 +232,5 @@ R3885,,not retrieved,,,0,,,epmc:no id | core:title none | pdf:no candidates,2026
 R3904,,not retrieved,,,0,,,epmc:no id | core:title none | pdf:no candidates,2026-11-22T06:02:00+00:00
 R3946,10.1016/j.drugpo.2009.12.003,not retrieved,,,0,,,epmc:no pmcid | core:224623146 none; core:doi none | record:not pdf (200) | pass2: html:no OA location,2026-11-22T06:02:02+00:00
 R4025,10.1080/10826080701205869,not retrieved,,,0,,,epmc:no pmcid | core:436018329 none; core:doi none | record:blocked | pass2: html:no OA location,2026-11-22T06:02:05+00:00
-R4247,,not retrieved,,,0,,,epmc:no pmcid | core:title none | record:not pdf (403),2026-11-22T06:02:11+00:00
+R4247,,retrieved,unodc_html,https://www.unodc.org/unodc/en/data-and-analysis/bulletin/bulletin_1975-01-01_3_page003.html,15833,,5a0d7e4f0d2af961d75e9d6f1dd77357b0cb7a9a0f587535ebc0f83676375c83,epmc:no pmcid | core:title none | record:not pdf (403) | D5: UNODC website,2026-12-30
 R4381,10.14456/dcj.2026.13,retrieved,pdf,https://he01.tci-thaijo.org/index.php/DCJ/article/download/282770/190977,39376,13,e3a441b5295f46256f70837e2f5fbc71c3e172780ec09ce89b0669b191993129,epmc:no pmcid | core:doi none | openalex:pdf,2026-11-22T06:02:17+00:00

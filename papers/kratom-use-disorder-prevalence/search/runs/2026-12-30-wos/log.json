@@ -1,0 +1,61 @@
+{
+ "exports": {
+  "savedrecs1.ris": 1000,
+  "savedrecs2.ris": 611
+ },
+ "records": 1611,
+ "with_abstract": 1172,
+ "matched": {
+  "doi": 1250,
+  "new": 256,
+  "title": 104,
+  "duplicate within Web of Science": 1
+ },
+ "records_of_the_main_run_found_again": 1346,
+ "new_records": 256,
+ "new_outside_concept_b": 132,
+ "to_screen": {
+  "abstract": 17,
+  "rescued": 9,
+  "new": 124
+ },
+ "record_types": {
+  "JOUR": 1575,
+  "CPAPER": 11,
+  "CHAP": 4,
+  "BOOK": 21
+ },
+ "new_without_abstract_to_screen": 76,
+ "groups": {
+  "rescued": [
+   "R1755",
+   "R1821",
+   "R0596",
+   "R0075",
+   "R0147",
+   "R3165",
+   "R2888",
+   "R2148",
+   "R4079"
+  ],
+  "abstract": [
+   "R1556",
+   "R0241",
+   "R1729",
+   "R0066",
+   "R0338",
+   "R1062",
+   "R1288",
+   "R0693",
+   "R1777",
+   "R1625",
+   "R1814",
+   "R3753",
+   "R3784",
+   "R2366",
+   "R3022",
+   "R1808",
+   "R1684"
+  ]
+ }
+}

@@ -46,6 +46,10 @@ def main():
         out_s.append({**{c: s.get(c, "") for c in SAMPLE_COLS}, "sample_id": sid,
                       "report_ids": ";".join(r["rec_id"] for r in smap[s["study_id"]]),
                       "first_author": u.get("first_author", ""), "year": u.get("year", ""), "doi": u.get("doi", "")})
+    # R0243: the values come from the thesis (2024); the record of the search is the journal version of 2026 without volume and DOI
+    for s in out_s:
+        if s["report_ids"].startswith("R0243"):
+            s["year"] = "2024"
     n = 0
     for e in ests:
         if e["sample_key"] not in ids:

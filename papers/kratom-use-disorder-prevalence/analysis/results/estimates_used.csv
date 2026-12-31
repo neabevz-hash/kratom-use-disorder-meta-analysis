@@ -17,9 +17,10 @@ S09,Smith,2022,USA,North America,online_consumers,L1,L1,DSM-5-SUD,past 12 months
 S09,Smith,2022,USA,North America,online_consumers,L2,L2,DSM-5-SUD,past 12 months,20,129,15.5,sum of bands
 S09,Smith,2022,USA,North America,online_consumers,L3,L3,DSM-5-SUD,past 12 months,11,129,8.5,direct
 S10,Garcia-Romeu,2020,USA,North America,online_consumers,L1,L1,DSM-5-SUD,past 12 months,344,2798,12.3,n minus below
-S10,Garcia-Romeu,2020,USA,North America,online_consumers,L2,L2,DSM-5-SUD,past 12 months,56,2798,2,direct
+S10,Garcia-Romeu,2020,USA,North America,online_consumers,L2,L2,DSM-5-SUD,past 12 months,68,2798,2.4,direct
+S10,Garcia-Romeu,2020,USA,North America,online_consumers,L3,L3,DSM-5-SUD,past 12 months,17,2798,0.6,direct
 S11,Hill,2024,USA,North America,online_consumers,L1,L1,DSM-5-SUD,NR,525,2061,25.5,direct
 S11,Hill,2024,USA,North America,online_consumers,L2,L2,DSM-5-SUD,NR,178,2061,8.6,sum of bands
 S11,Hill,2024,USA,North America,online_consumers,L3,L3,DSM-5-SUD,NR,73,2061,3.5,direct
-S13,Kanchanasim,2026,THA,Southeast Asia,other,L2,L2-screen,ASSIST,current,0,80,0,direct
+S13,Kanchanasim,2024,THA,Southeast Asia,other,L2,L2-screen,ASSIST,current,0,80,0,direct
 S14,Singh,2014,MYS,Southeast Asia,community_users,L2,L2-scale,LDQ,NR,293,293,100,sum of bands

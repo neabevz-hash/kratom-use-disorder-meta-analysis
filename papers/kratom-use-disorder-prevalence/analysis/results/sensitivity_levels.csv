@@ -1,0 +1,13 @@
+analysis,k,n,prev,lo,hi,pi_lo,pi_hi
+"L1, North America, inverse variance with Hartung-Knapp",5,5706,28.7,14.5,48.9,4.7,76.8
+"L2, North America, inverse variance with Hartung-Knapp",5,5706,10.7,3.5,28.3,0.7,68.4
+"L3, North America, inverse variance with Hartung-Knapp",5,5706,4.3,1,16.3,0.1,60.8
+"L1, North America, without the sample restricted to regular users",4,5311,24.7,16,36.1,9.1,51.9
+"L2, North America, without the sample restricted to regular users",4,5311,9,4,19.1,1.5,40
+"L3, North America, without the sample restricted to regular users",4,5311,3.7,1.2,10.8,0.3,32
+"L2, North America, without the two largest samples",3,847,18.8,16.3,21.5,16.3,21.5
+"L1, North America, S06 from its companion report (238/357)",5,5668,32.2,18.1,50.5,6.9,75.3
+"L1, all samples, with Singh et al. (2019) from its abstract (148/150)",8,6124,44.8,20.4,72,2.6,96.1
+"L1, all samples, with Singh et al. (2019) from its abstract (149/150)",8,6124,46.2,19.7,75.1,2,97.2
+"L2, S07 as classified by its author (4/10)",12,6649,27.9,6.7,67.5,0.1,99.3
+"L2, S13 restricted to past-3-month users (0/9)",12,6578,32.4,9.2,69.3,0.2,99.1

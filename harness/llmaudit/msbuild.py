@@ -105,6 +105,13 @@ def make_reference_docx(path: Path, double: bool = True) -> Path:
     st["Bibliography"].paragraph_format.first_line_indent = Inches(-0.5)
     _font(st["Compact"], 10)
     _spacing(st["Compact"], 1.0, indent=0)   # table cells: no first-line indent inherited from Body Text
+    # pandoc gives tight lists the same "Compact" style as table cells, so lists in the text came out
+    # at 10 pt (Death Studies reviewers noticed). to_docx() moves body-level list paragraphs to this style.
+    if "List Text" not in [s.name for s in st]:
+        lt = st.add_style("List Text", WD_STYLE_TYPE.PARAGRAPH)
+        lt.base_style = st["Normal"]
+        _font(lt, 12)
+        _spacing(lt, line, indent=0)
     for name, (bold, italic, align) in {
         "Title": (True, False, WD_ALIGN_PARAGRAPH.CENTER),
         "Heading 1": (True, False, WD_ALIGN_PARAGRAPH.CENTER),
@@ -210,7 +217,24 @@ def to_docx(md: str, out: Path, reference: Path, resource_dir: Path | None = Non
         cmd += ["--resource-path", str(resource_dir)]
     subprocess.run(cmd, check=True)
     src.unlink()
+    _restyle_body_lists(out)
     return out
+
+
+def _restyle_body_lists(path: Path) -> int:
+    """Body-level paragraphs in pandoc's "Compact" style are tight-list items: give them the full-size
+    "List Text" style. Document.paragraphs does not include table cells, which keep "Compact"."""
+    d = Document(str(path))
+    if "List Text" not in [s.name for s in d.styles]:
+        return 0
+    n = 0
+    for par in d.paragraphs:
+        if par.style is not None and par.style.name == "Compact":
+            par.style = d.styles["List Text"]
+            n += 1
+    if n:
+        d.save(str(path))
+    return n
 
 
 def word_count(md: str) -> int:
