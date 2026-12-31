@@ -8,9 +8,9 @@ This repository contains the records, decisions, extracted data and analysis cod
 - Archived release (Zenodo): https://doi.org/10.5281/zenodo.24512279
 - Author: Martin Rekhert, Higher School of Psychology, Turan University, Almaty, Kazakhstan (ORCID [0009-0001-2402-2031](https://orcid.org/0009-0001-2402-2031))
 
-## Version 1.1.0 (31 December 2026)
+## Version 1.1.1 (31 December 2026)
 
-Corrects one error of version 1.0.0 and adds what was done since:
+Corrects one error of version 1.0.0 and adds what was done since. Version 1.1.0 on Zenodo was released by mistake with the files of version 1.0.0 and should not be used.
 
 - **Correction.** The severity counts of Garcia-Romeu et al. (2020; sample S10) had been taken from the abstract, because Table 2 was missing from the converted full text. The table gives 68 people with moderate or severe disorder (not 56) and 17 with severe disorder (missing before). Severe KUD changes from 5.1% to 3.4% in all samples and from 6.5% to 4.2% in North America; the primary outcome from 29.1% to 29.4%; any KUD does not change (deviation D6).
 - **Search and access.** Web of Science (30 December 2026; 256 new records, no eligible study) and full texts through university access (D5).
